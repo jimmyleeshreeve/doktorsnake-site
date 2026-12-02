@@ -14,6 +14,12 @@ I'm Doktor Snake: writer, magician and explorer of consciousness. Here you'll fi
 
 [Explore services](#work-with-me) · [Read and explore](#read-and-explore) · [Browse the catalogue](/catalogue/)
 
+<div class="card">
+  <h2>Book a chat with Doktor Snake</h2>
+  <p class="text">If you’re thinking about working with me or want to talk an idea through, pick a time that suits you. No obligation. You can join in your browser without an account, and audio only is fine.</p>
+  <p><a class="btn" href="https://calendar.proton.me/u/1/bookings#wv3zm2eDAdnANHfY_3xMee6pRuhylLWr_jPgDTVz3aM=">Book a chat</a></p>
+</div>
+
 <img class="about-hero" src="/assets/img/ds-logo.jpg"
      alt="Doktor Snake — Edge Cult">
      
