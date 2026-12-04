@@ -53,9 +53,9 @@ Magick, insight and practical approaches for the situations and changes you're f
 
 <div class="card">
   <p class="eyebrow">PRIVATE INSIGHT</p>
-  <h3>Readings</h3>
-  <p class="text">Intuitive and symbolic perspectives on your questions, circumstances and decisions.</p>
-  <p><a class="btn" href="/readings/">Explore Readings →</a></p>
+  <h3>Remote Viewing</h3>
+  <p class="text">A focused session to explore a situation, question or decision, with impressions and a personal interpretation.</p>
+  <p><a class="btn" href="/remote-viewing/">Explore Remote Viewing →</a></p>
 </div>
 
 <div class="card">
