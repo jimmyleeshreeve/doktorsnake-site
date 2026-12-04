@@ -28,7 +28,7 @@ A private one-hour consultation with Doktor Snake, focused on whatever you want 
 Dokology is private mentorship for the age of MachineKind. Master attention, navigate uncertainty, work with AI, and learn to ride the storms of a rapidly changing world.  
 <https://www.doktorsnake.com/dokology/>
 
-### Remote Vieing from Doktor Snake
+### Remote Viewing from Doktor Snake
 
 A focused session to explore a situation, question or decision, with impressions and a personal interpretation.  
 <https://www.doktorsnake.com/remote-viewing/>
