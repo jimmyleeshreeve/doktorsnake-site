@@ -1,7 +1,7 @@
 ---
 layout: layout.njk
 title: "Doktor Snake — Magick, Consciousness and the Human–Machine Frontier"
-description: "Private magick workings, readings, talismans and Dokology mentorship. Explore essays, fiction and field reports on consciousness, folklore, AI and the unexplained."
+description: "Private magick workings, remote viewing, talismans and Dokology mentorship. Explore essays, fiction and field reports on consciousness, folklore, AI and the unexplained."
 date: 2026-10-14
 image: "/assets/img/ds-logo.jpg"
 ---
@@ -10,7 +10,7 @@ image: "/assets/img/ds-logo.jpg"
 
 **Hacking the system · Breaking the code**
 
-I'm Doktor Snake: writer, magician and explorer of consciousness. Here you'll find private workings, readings and mentorship, alongside writing, fiction and field reports from the stranger edges of reality.
+I'm Doktor Snake: writer, magician and explorer of consciousness. Here you'll find private workings, remote viewing and mentorship, alongside writing, fiction and field reports from the stranger edges of reality.
 
 [Explore services](#work-with-me) · [Read and explore](#read-and-explore) · [Browse the catalogue](/catalogue/)
 
