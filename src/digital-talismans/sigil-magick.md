@@ -37,10 +37,6 @@ Spend a few quiet moments looking at the sigil. Close your eyes and let the shap
 
 <small class="copy-note">The shopping cart offers PayPal and Stripe. Bitcoin, Ethereum and other cryptocurrencies are available on request.</small>
 
-<img class="about-hero" src="/assets/img/sigil-magick.jpg"
-     alt="Magician overlooking the cyberpunk skyline of MoonCity"
-     loading="lazy">
-
 ## How I charge my own sigils
 
 > When I make a sigil for myself, I start with a precise intention. Once I've put it into a shape, I let it go.
@@ -67,3 +63,7 @@ Spend a few quiet moments looking at the sigil. Close your eyes and let the shap
     allowfullscreen>
   </iframe>
 </div>
+
+<img class="about-hero" src="/assets/img/sigil-magick.jpg"
+     alt="Magician overlooking the cyberpunk skyline of MoonCity"
+     loading="lazy">
