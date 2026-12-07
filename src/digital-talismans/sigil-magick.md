@@ -4,7 +4,7 @@ description: "A personal sigil drawn in ink and charged in a private fire rite b
 layout: layout.njk
 date: 2026-11-19
 permalink: /digital-talismans/sigil-magick/
-image: "/assets/img/sigil-magick.jpg"
+image: "/assets/img/sigil-magick-array.jpeg"
 ---
 
 # SIGIL MAGICK
