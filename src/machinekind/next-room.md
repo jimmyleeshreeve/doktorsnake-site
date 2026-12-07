@@ -18,7 +18,7 @@ tags:
 
 DOKTOR SNAKE | TRANSMISSIONS FROM THE SLOPCORE LOUNGE
 
-[Read Part Five of The Keys to the Tarot](/machinekind/next-room/)
+[Read Part Five of The Keys to the Tarot](/machinekind/girl-not-born-yet/)
 
 <img class="about-hero" src="/assets/img/whiskers-moonlit-tarot.jpg" alt="Whiskers and his moonlit tarot" loading="lazy">
 

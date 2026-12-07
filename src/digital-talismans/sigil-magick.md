@@ -15,17 +15,6 @@ I make each sigil by hand for the intention you send me. I draw it in ink, photo
 
 This is a small, focused working. You might have a career move in mind, something difficult you want to see through, or a new venture you'd like to begin with a blessing. Start with one thing you can put into a sentence. If there are several issues tangled together, a larger working gives me room to address them.
 
-<div class="video-embed">
-  <iframe
-    src="https://www.youtube.com/embed/cEIL84bW0zA"
-    title="Doktor Snake on sigil magick"
-    loading="lazy"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-</div>
-
 ## What I do
 
 I hold your intention in mind and go into a light trance. Then I take up my fountain pen and let the lines come. This is automatic drawing. As the lines take shape, I work your intention into the geometry of the sigil.
@@ -67,3 +56,14 @@ Spend a few quiet moments looking at the sigil. Close your eyes and let the shap
      <img class="about-hero" src="/assets/img/sigil-magick-clipboard.jpeg"
      alt="Sigils drawn by Doktor Snake on a clipboard"
      loading="lazy">
+     
+     <div class="video-embed">
+  <iframe
+    src="https://www.youtube.com/embed/cEIL84bW0zA"
+    title="Doktor Snake on sigil magick"
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>

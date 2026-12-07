@@ -21,6 +21,8 @@ noindex: false
 
 ✔ **No particular beliefs required.** Consultations are suitable for people of any faith or none.
 
+Private and conducted by Doktor Snake. No automation, no pre-written script. I read your questionnaire beforehand, then meet you in a live conversation shaped by what you actually want to explore. You receive a brief typed record of the main ground covered afterwards.
+
 **$250**
 
 <a href='https://www.fatfreecartpro.com/ecom/gb.php?&c=cart&ejc=2&cl=434879&i=1903412' onclick='return EJEJC_lc(this);' style='display:inline-block;background: #17c200 url(https://www.e-junkie.com/ej/images/newaddtocart.png) center/100px no-repeat;border: none;padding: 7px 55px;border-radius: 3px;box-shadow: 1px 2px 2px rgba(0,0,0,0.2);text-decoration: none;' target='ej_ejc' class='ec_ejc_thkbx'>&nbsp;</a>&nbsp;<a href="https://www.fatfreecartpro.com/ecom/gb.php?c=cart&ejc=2&cl=434879" target="ej_ejc" class="ec_ejc_thkbx" onclick="return EJEJC_lc(this);" style="display:inline-block;background: #17c200 url(https://www.e-junkie.com/ej/images/newviewcart.png) center/90px no-repeat;border: none;padding: 7px 55px;border-radius: 3px;box-shadow: 1px 2px 2px rgba(0,0,0,0.2);cursor: pointer;text-decoration: none;">&nbsp;</a>

@@ -66,7 +66,7 @@ The aim is to see what emerges—and consider it with an open mind.
 
 <p class="text"><strong>INVESTMENT</strong> :: $150 USD</p>
 
-One target. One session. A written report and one follow-up question.
+Private and conducted by Doktor Snake, with paper notebook and pencil to hand. No automation. You receive a raw stream of impressions, a separate interpretation, and a typed record to reflect on afterwards.
 
 <a class="btn btn-deploy ec_ejc_thkbx" href="https://www.fatfreecartpro.com/ecom/gb.php?&amp;c=cart&amp;ejc=2&amp;cl=434879&amp;i=1906159" onclick="if (typeof EJEJC_lc === 'function') return EJEJC_lc(this);" target="ej_ejc">Add to Cart — $150</a>
 
