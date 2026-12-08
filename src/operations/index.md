@@ -218,9 +218,18 @@ who want something direct, specific and proven through long use.
   <p class="eyebrow">Deal With Enemies</p>
   <h3>HexCast :: Albatross Edition</h3>
   <p>
-    Get rid of troublemakers, wrongdoers, and those wishing you ill-will.
+    Deal with troublemakers, wrongdoers, and those wishing you ill-will.
   </p>
   <p><a href="/operations/hexcast/">View Working →</a></p>
+</div>
+
+<div class="card">
+  <p class="eyebrow">Lose Unwanted People</p>
+  <h3>Miscreant Begone</h3>
+  <p>
+    Removes troublesome people from your life.
+  </p>
+  <p><a href="/operations/miscreant-begone/">View Working →</a></p>
 </div>
 
 <div class="card">
