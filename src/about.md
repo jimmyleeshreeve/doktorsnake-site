@@ -234,11 +234,11 @@ There are thousands of people selling secrets.
 </div>
 
 <div class="card">
-  <h3>BOOK A READING</h3>
+  <h3>REMOTE VIEWING</h3>
   <p class="text">
-   Get clarity, insight, direction.
+   A focused session to explore a situation, question or decision, with impressions and a personal interpretation.
   </p>
-  <p><a class="btn" href="/readings/">View Readings →</a></p>
+  <p><a class="btn" href="/remote-viewing/">View Remote Viewing →</a></p>
 </div>
 
 <div class="card">
