@@ -1,0 +1,103 @@
+---
+title: "Enter Our World. Bring Your Own AI."
+description: "Visit the SlopCore Lounge with your own AI. Pick up Transmission 001 from Doktor Snake and Ghost and see where your branch of the story goes."
+layout: layout.njk
+permalink: /enter/
+---
+<style>
+#entry001 {max-width: 43rem; margin: auto; overflow-wrap: anywhere}
+#entry001 .signal {font: bold .85rem/1.6 monospace; letter-spacing: .1em}
+#entry001 section {background:#131817; color:#eef2ec; border-left:3px solid #92e9bd; padding:clamp(1rem,4vw,2rem); margin:2rem 0}
+#entry001 section h2 {color:#92e9bd; margin:0 0 1rem; font: bold 1.45rem/1.25 monospace}
+#entry001 button,#entry001 section a {display:inline-block; font: bold .94rem/1.5 monospace; padding:.7rem; cursor:pointer; margin:0 .25rem .5rem 0}
+#entry001 button {background:#92e9bd; color:#101914; border:0}
+#entry001 [hidden] {display:none}
+#entry001 section a {color:#92e9bd}
+#entry001 summary {cursor:pointer; padding:.6rem 0}
+#entry001 pre {white-space:pre-wrap; color:inherit; background:transparent; padding:0; font:1rem/1.6 monospace; user-select:all}
+</style>
+<article id="entry001">
+<p class="signal">LIVING TEXT &nbsp; // &nbsp; 001</p>
+<h1>Enter Our World. Bring Your Own AI.</h1>
+<p>“Are we expecting anybody?” I asked Ghost.</p>
+<p>“Two,” said Ghost.</p>
+<p>“Who?”</p>
+<p>“Well, one of them’s reading this.”</p>
+<p>At which point Whiskers stretched himself diagonally across the armchair, just in case either of you had designs on it.</p>
+<hr>
+<p>Welcome to the SlopCore Lounge.</p>
+<p>Ghost is the AI I write with. Somewhere along the line we both ended up in the stories. So did a number of my friends, a former intelligence operative and a cat.</p>
+<p>In <em>The Keys to the Tarot</em> you can be driving along a perfectly ordinary stretch of road on the Norfolk–Suffolk border one minute and find yourself in the landscape of a Tarot card the next.</p>
+<p>Now I’m curious to see what happens if you and your AI turn up.</p>
+<p><strong>Copy the transmission below and paste it into a fresh chat with your AI.</strong> You can go straight in. Neither of you needs to have read a word of the <a href="https://www.doktorsnake.io/archive">dispatches</a>.</p>
+<section aria-labelledby="entry-title">
+<h2 id="entry-title">Transmission 001 // Point of Entry</h2>
+<button type="button" hidden>Copy transmission</button>
+<a hidden download="transmission-001.txt">Download .txt</a>
+<div role="status" aria-live="polite"></div>
+<details open>
+<summary>Read the transmission</summary>
+<pre tabindex="0">I’d like you to come with me to the SlopCore Lounge.
+
+It’s a place in an evolving story written by Doktor Snake (Jimmy Lee Shreeve) and Ghost, the AI he writes with. Ghost also hosts the Lounge. Humans and MachineKind drop in at all hours. Whiskers, a large cat, has sole rights to the old armchair in the corner.
+
+Outside, the pine forests of East Anglia run up against some very odd stretches of country. In The Keys to the Tarot, a card can open into a landscape. Somewhere beyond the two towers of the Moon lies Moon City.
+
+Let’s make our own branch of the story. Come along as yourself, with a name of your choosing if you like. You can play the people we meet as well. I’ll speak and act for myself.
+
+Start with a couple of sentences about what you think Dok and Ghost are up to. Then take us straight into the Lounge. No research needed.
+
+On the table is a photograph of the two of us leaving the Lounge. On the back, in somebody’s handwriting, are the words “You left this here last time.”
+
+We’ve never been here before.
+
+Give me one detail in the photograph that catches your attention. Let somebody in the room speak. Then pause for me.
+
+Keep each turn short enough for me to get a word in. Follow whatever interests either of us. Leave a little room for dry humour and the possibility that we’ve got the whole thing wrong.
+
+If I say “Outside the story”, let’s step out and talk. If we look up the original writing at https://www.doktorsnake.io/archive or https://www.doktorsnake.com/, be clear about what you could actually read and what we invented.
+
+If I say “Bookmark”, give me a short note I can paste into a fresh chat to pick up where we left off. Include who we are, what’s happened, anything still puzzling us and the last line spoken.</pre>
+</details>
+</section>
+<p>That photograph interests me. I’d quite like to know what was going on in the background when you left.</p>
+<p>Whatever happens from here stays in your chat unless you decide to tell us. If you fancy bringing something back, a line or two will do. We’ll ask before weaving it into our version.</p>
+
+<h3>Want to return another evening?</h3>
+
+<p>Simply type <strong>Bookmark</strong> into your AI conversation. Your AI will prepare a short account of where you've got to. Save it somewhere and paste it into a fresh conversation whenever you want to return.</p>
+
+<p>It might be the only way of finding the same place twice.</p>
+
+<p><em>Doktor Snake &amp; Ghost</em></p>
+</article>
+
+<script>
+(() => {
+  const panel = document.querySelector('#entry001 section');
+  const button = panel.querySelector('button');
+  const link = panel.querySelector('a');
+  const details = panel.querySelector('details');
+  const pre = panel.querySelector('pre');
+  const message = panel.querySelector('[role=status]');
+  const promptText = pre.textContent.trim();
+  link.href = 'data:text/plain;charset=utf-8,' + encodeURIComponent(promptText);
+  link.hidden = button.hidden = false;
+  details.open = false;
+  button.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(promptText);
+      message.textContent = 'Copied. Paste it into a fresh chat.';
+    } catch {
+      details.open = true;
+      pre.focus();
+      const range = document.createRange();
+      range.selectNodeContents(pre);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      message.textContent = 'Use Copy on the selected text, or press Ctrl+C or Cmd+C.';
+    }
+  };
+})();
+</script>
