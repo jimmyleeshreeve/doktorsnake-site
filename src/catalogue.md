@@ -33,6 +33,11 @@ Dokology is private mentorship for the age of MachineKind. Master attention, nav
 A focused session to explore a situation, question or decision, with impressions and a personal interpretation.  
 <https://www.doktorsnake.com/remote-viewing/>
 
+### Sigil Magick
+
+A personal sigil drawn in ink and charged in a private fire rite by Doktor Snake. One sigil for one clear intention.  
+<https://www.doktorsnake.com/sigil-magick/>
+
 ### Retainer
 
 Get Doktor Snake on a monthly retainer — direct access and workings throughout the year.  
@@ -274,57 +279,12 @@ People have been at their very wits end of despair, but when they stumbled acros
 
 ---
 
-## Digital Talismans
+## Digital Shop
 
-Charged media for money, momentum, protection, and influence.  
-<https://www.doktorsnake.com/digital-talismans/>
-
-### Daimonic Money Machine — Digital Talisman
-
-Invocation of daemon Prince Clauneck to draw money and revenue — audio and epub  
-<https://www.doktorsnake.com/digital-talismans/money-machine/>
-
-### GET RICH NOW
-
-A SoundScape protocol for wealth, insight and intention.  
-<https://www.doktorsnake.com/digital-talismans/get-rich-now/>
-
-### GRIMWIRE_01 | Cybernaut Sigil Protocol
-
-A post-modern grimoire for signal operators. GRIMWIRE_01 delivers the Cybernaut Sigil Protocol as a premium EPUB with companion audio transmission.  
-<https://www.doktorsnake.com/digital-talismans/grimwire-01/>
-
-### Money Attractor — Digital Talisman
-
-A short audio-visual talisman designed to shift your state around money, opportunity, and receptivity, bringing practical momentum.  
-<https://www.doktorsnake.com/digital-talismans/money-attractor/>
-
-### Sigil Magick
-
-A personal sigil drawn in ink and charged in a private fire rite by Doktor Snake. One sigil for one clear intention.  
-<https://www.doktorsnake.com/digital-talismans/sigil-magick/>
-
-### SnakeWood Rite
-
-Your intention becomes a personal sigil, created by hand, carried into a private working at the ancient twin Bronze Age mounds of SnakeWood, then returned to you as a unique digital talisman.  
-<https://www.doktorsnake.com/snakewood/>
-
-### The Sigil Machine
-
-Custom Sigil — Built from Your Intent. A personal sigil constructed and set using the Cybernaut Protocol. [Check current availability before sharing.]  
-<https://www.doktorsnake.com/digital-talismans/sigil-machine/>
-
----
-
-## Inner Practices
-
-Exploring ancient models of consciousness via audio meditations  
-<https://www.doktorsnake.com/inner-practices/>
-
-### The Ka
-
-An Ancient Egyptian Meditation on the Vital Self  
-<https://www.doktorsnake.com/inner-practices/ka/>
+Digital talismans, soundscapes and experiments in consciousness.  
+<a href="https://doktorsnake.e-junkie.com/"
+   target="_blank"
+   rel="noopener">https://doktorsnake.e-junkie.com/ ↗</a>
 
 ---
 
@@ -332,23 +292,6 @@ An Ancient Egyptian Meditation on the Vital Self
 
 Digital experiments and playable artefacts, including GOODBYE — a cyber oracle from The Keys to the Tarot.  
 <https://www.doktorsnake.com/apps/>
-
----
-
-## Operators
-
-Tactical transmissions — digital products designed to sharpen perception, interrupt automatic thinking, strengthen independent judgment.  
-<https://www.doktorsnake.com/operators/>
-
-### DOKOLOGY 001 — Tactical Mind System
-
-Personal Performance & Cognitive Control in a World of Noise  
-<https://www.doktorsnake.com/operators/dokology-001/>
-
-### Operator Signal 001 — Pattern Before Story
-
-Operators learn to step outside the story long enough to observe the pattern.  
-<https://www.doktorsnake.com/operators/operator-signal-001/>
 
 --- 
 

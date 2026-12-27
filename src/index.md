@@ -59,6 +59,18 @@ Magick, insight and practical approaches for the situations and changes you're f
 </div>
 
 <div class="card">
+  <p class="eyebrow">ETHER CAST</p>
+  <h3>Sigil Magick</h3>
+  <p class="text">
+    What would your deepest desire look like
+    if the unconscious were allowed to draw it?
+    One intention. One personal sigil.
+    Created and deployed in art-trance.
+  </p>
+  <p><a class="btn" href="/sigil-magick/">Commission a Sigil →</a></p>
+</div>
+
+<div class="card">
   <p class="eyebrow">CONTINUING OPERATIONS</p>
   <h3>Retainer</h3>
   <p class="text">Ongoing private workings and direct access for those who want a sustained approach.</p>
@@ -90,7 +102,7 @@ Magick, insight and practical approaches for the situations and changes you're f
   <p class="eyebrow">TALISMANX</p>
   <h3>Digital and Physical Talismans</h3>
   <p class="text">Explore digital ritual artefacts and audio, or physical talismans and lucky coins.</p>
-  <p><a class="btn" href="/digital-talismans/">Digital Talismans →</a> <a class="btn" href="/talismans/">Physical Talismans →</a></p>
+  <p><a class="btn" href="https://doktorsnake.e-junkie.com/" target="_blank" rel="noopener">Digital Talismans ↗</a> <a class="btn" href="/talismans/">Physical Talismans →</a></p>
 </div>
 
 <p>Not sure where to start? <a href="/contact/">Contact Doktor Snake →</a></p>

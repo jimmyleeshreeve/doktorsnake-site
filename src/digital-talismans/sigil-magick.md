@@ -1,59 +1,83 @@
 ---
 title: "Sigil Magick"
-description: "A personal sigil drawn in ink and charged in a private fire rite by Doktor Snake. One sigil for one clear intention."
+description: "One intention. Doktor Snake draws your sigil by hand in art-trance, deploys it and sends you both the original drawing and a stylised digital version."
 layout: layout.njk
-date: 2026-11-19
-permalink: /digital-talismans/sigil-magick/
-image: "/assets/img/sigil-magick-array.jpeg"
+permalink: /sigil-magick/
+image: "/assets/img/sigil-art-trance.jpg"
 ---
 
 # SIGIL MAGICK
 
-<p class="text">One intention. One hand-drawn sigil. One fire rite.</p>
+<p class="text">One intention. One hand-drawn sigil. Two versions to keep.</p>
 
-I make each sigil by hand for the intention you send me. I draw it in ink, photograph it, then burn the original in an old tobacco tin.
+<img class="about-hero" src="/assets/img/sigil-art-trance.jpg" alt="Sigil Magick — Art-Trance. A fountain pen tracing a vermilion sigil." loading="eager">
 
-This is a small, focused working. You might have a career move in mind, something difficult you want to see through, or a new venture you'd like to begin with a blessing. Start with one thing you can put into a sentence. If there are several issues tangled together, a larger working gives me room to address them.
+**If you were to ask me what your sigil was going to look like, I couldn’t tell you.**
 
-## What I do
+I generally find out about half a second before the ink dries.
 
-I hold your intention in mind and go into a light trance. Then I take up my fountain pen and let the lines come. This is automatic drawing. As the lines take shape, I work your intention into the geometry of the sigil.
+Years ago, when I was studying the work of Austin Osman Spare, I’d write down what I wanted, reduce the sentence to a handful of letters and work them into a symbol.
 
-I photograph the finished drawing. Then I burn the original in the tin. In the language of the rite, that's the moment I cast your intention into the ether. The photograph is yours to keep.
+Once I’d got the hang of it, I went about it the other way round.
 
-## How it works
+I let the unconscious do the drawing.
 
-1. **Send me your intention.** Reply to the order confirmation email with the one outcome you'd like the working to focus on.
-2. **I confirm and carry out the rite.** I draw your sigil, photograph it and burn the original.
-3. **I send you the photograph and instructions.** You'll receive both by email or messenger.
+## Intention
 
-## What you do
+Tell me one thing you’d like to bring about. Use your own words.
 
-Spend a few quiet moments looking at the sigil. Close your eyes and let the shape fill your inner vision. Then let it go and get on with your day. You can come back to the image whenever you feel drawn to it.
+*I want to land my first paying client as a freelance photographer.*
+
+That’ll do nicely. You can leave the business of turning it into a piece of sorcery to me.
+
+## Sigil
+
+I give your intention my full attention. Then I let the words go, pick up my fountain pen and slip into what I call *art-trance*.
+
+I let my hand move across the paper. At this point I’m as interested as you are to see where the pen goes.
+
+## Deployment
+
+Once the drawing is complete, I hold the image in my mind and let it go.
+
+My theory is that a symbol can slip past the part of the mind that insists on talking the whole thing over for the umpteenth time. I think of it as handing your intention over to the deeper mind.
+
+In the old language of magick, I’ve cast it into the ether.
+
+## What you receive
+
+I’ll email you both versions of your personal sigil.
+
+- **The original** — a photograph of the ink drawing, just as it came off the pen.
+- **The stylised version** — a digital image based on the same lines, ready to print or keep on your phone.
+
+By the time you receive them, I’ve done the working. If you fancy trying it yourself, spend a few quiet moments looking at either image. Close your eyes, let the shape fill your inner vision, then let it go and get on with your day.
+
+If you’re the photographer, incidentally, I’d also let a few people know you’re available for hire.
+
+## Commission a sigil
+
+**After ordering, reply to your confirmation email with your intention.** One sentence is plenty.
+
+The fee covers one private working and both digital images. No particular outcome is guaranteed.
 
 <p class="text"><strong>INVESTMENT</strong> :: $150 USD</p>
 
-<a class="btn btn-deploy ec_ejc_thkbx" href="https://www.fatfreecartpro.com/ecom/gb.php?&c=cart&ejc=2&cl=434879&i=1905676" onclick="return EJEJC_lc(this);" target="ej_ejc">Add to Cart — $150</a>
+<a class="btn btn-deploy ec_ejc_thkbx" href="https://www.fatfreecartpro.com/ecom/gb.php?&c=cart&ejc=2&cl=434879&i=1905676" onclick="if (typeof EJEJC_lc === 'function') return EJEJC_lc(this);" target="ej_ejc">Add to Cart — $150</a>
 
 <small class="copy-note">The shopping cart offers PayPal and Stripe. Bitcoin, Ethereum and other cryptocurrencies are available on request.</small>
 
-## How I charge my own sigils
-
-> When I make a sigil for myself, I start with a precise intention. Once I've put it into a shape, I let it go.
->
-> The theory is that an image can carry an intention past the part of the mind that wants to keep talking it over. I think of it as handing the intention to the chthonic part of the mind, where it can run in the background.
->
-> The old language says it's working in the ether. I like both ways of putting it. Either way, I close the tin and get on with the day.
+## From my notebook
 
 <img class="about-hero" src="/assets/img/sigil-magick-array.jpeg"
      alt="Sigils drawn by Doktor Snake"
      loading="lazy">
      
-     <img class="about-hero" src="/assets/img/sigil-magick-clipboard.jpeg"
+<img class="about-hero" src="/assets/img/sigil-magick-clipboard.jpeg"
      alt="Sigils drawn by Doktor Snake on a clipboard"
      loading="lazy">
      
-     <div class="video-embed">
+<div class="video-embed">
   <iframe
     src="https://www.youtube.com/embed/cEIL84bW0zA"
     title="Doktor Snake on sigil magick"
